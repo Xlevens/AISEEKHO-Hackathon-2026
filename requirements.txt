@@ -1,0 +1,6 @@
+groq
+fastapi
+uvicorn
+pydantic
+requests
+python-multipart
